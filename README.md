@@ -122,35 +122,35 @@ Key engineering contributions:
 
 ## 🚀 Featured Project
 
-### FinTalk | AI Financial Assistant Prototype
+### [Finora](https://github.com/MajidAli2006/finora) — Personal Finance App · Open Source
 
-A Flutter personal-finance app prototype combining financial dashboards, transaction management and conversational interfaces.
+> *Every account, one clear picture.*
+
+A personal-finance app for iOS, Android and Web, built as a **production-grade Flutter monorepo** — the codebase is the point.
 
 **Engineering highlights:**
 
-- Feature-first application architecture
-- Riverpod state management with code generation
-- Repository and service patterns
-- GoRouter navigation
-- Reusable design system
-- Financial data visualisation
-- Simulated financial data and AI conversations
+- **18-package Dart/Melos monorepo** — dependency direction and feature isolation enforced in CI
+- **Clean Architecture per feature** — domain, data and presentation layers; repositories return typed `Result`s
+- **A design system, not a theme file** — tokens, light/dark modes, custom-painted charts and a Widgetbook catalogue
+- **Accessible by construction** — survives 300% text and Arabic RTL; semantics on every interactive element
+- **Money is never a double** — an integer-based `Money` type with exact arithmetic, allocation and locale-aware formatting
+- **Secure sessions** — Keychain-backed store, inactivity expiry, token refresh and biometric app lock
+- **Proven, not promised** — 535 tests across 17 packages at 85.4% line coverage, with per-package gates
 
-**Stack:** Flutter · Dart · Riverpod · Freezed · GoRouter
+**Stack:** Flutter · Dart · Melos · Clean Architecture · BLoC · Fastlane · GitHub Actions
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MajidAli2006/AI-Financial-Advisor)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MajidAli2006/finora)
 
 ---
 
-## 📊 GitHub Activity
+## 📈 By the Numbers
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MajidAli2006&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="Majid's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MajidAli2006&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MajidAli2006&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+  <img src="https://img.shields.io/badge/Experience-8%2B_years-0077B5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Apps_shipped-25%2B-2E7D32?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Live_in_production-20%2B-512DA8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/App_reach-1M%2B_downloads-F05138?style=for-the-badge" />
 </p>
 
 ---
@@ -161,6 +161,24 @@ A Flutter personal-finance app prototype combining financial dashboards, transac
 - Mobile performance, security and accessibility
 - Automated testing and continuous delivery
 - AI-powered mobile experiences and LLM integration
+
+---
+
+## 💬 What People Say
+
+> *"Majid has become a truly senior engineer: he communicates clearly, owns his work and has become a natural leader within the team. As expectations on the team have grown, he has never fallen behind — quite the opposite. Any team would be lucky to have Majid, and I recommend him without hesitation."*
+>
+> — **André Mendes** · Backend Software Engineer, Cynergy Bank *(Tech Lead, 3 years)*
+
+> *"An expert in Flutter and Android development with a deep understanding of the development process, from concept to deployment. Excellent communication skills and a quick learner who adapts easily to new technologies. I would highly recommend him."*
+>
+> — **Hafsa Majid** · Certified Scrum Master & Agile Coach
+
+> *"Majid shows rich technical expertise in the Flutter framework, with both the aptitude and willingness to learn new tools as the situation requires. He can be a real asset for any development team."*
+>
+> — **Sajid Ali** · Full-Stack & FinTech Systems
+
+*More recommendations on [LinkedIn](https://www.linkedin.com/in/majid-ali-812275144/).*
 
 ---
 
