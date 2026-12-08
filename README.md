@@ -17,7 +17,7 @@ I specialise in Flutter development, mobile architecture, API integration, autom
 - 🧠 Currently exploring: **Applied AI, LLM Integration & Agentic Workflows**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/majid-ali-812275144/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majid-ali-dev.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majid-senior-dev.netlify.app/)
 
 ---
 
@@ -168,7 +168,7 @@ A Flutter personal-finance app prototype combining financial dashboards, transac
 
 I'm exploring remote **Senior / Lead Flutter** and **Cross-Platform Mobile Engineering** roles, and I'm keen to work with technology startups, FinTech companies, software agencies and enterprise engineering teams.
 
-🌐 **Portfolio:** [majid-ali-dev.netlify.app](https://majid-ali-dev.netlify.app/) &nbsp;·&nbsp; 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/majid-ali-812275144/)
+🌐 **Portfolio:** [majid-senior-dev.netlify.app](https://majid-senior-dev.netlify.app/) &nbsp;·&nbsp; 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/majid-ali-812275144/)
 
 ---
 
