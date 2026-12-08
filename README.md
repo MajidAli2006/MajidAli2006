@@ -1,22 +1,20 @@
-
 # Hi, I'm Majid Ali 👋
 
-### Senior Flutter & Mobile Software Engineer | 7+ Years of Experience
+### Senior Flutter & Mobile Software Engineer | 8+ Years of Experience
 
-📍 United Kingdom | Open to Remote Opportunities
+📍 Hertfordshire, United Kingdom &nbsp;·&nbsp; 🌍 Open to Remote Opportunities
 
-I'm a Senior Software Engineer with over 7 years of experience building secure, scalable and reliable mobile, web and enterprise applications, including production banking applications at **Cynergy Bank, UK**.
+<img src="https://komarev.com/ghpvc/?username=MajidAli2006&style=flat-square&color=0077B5" alt="Profile views" />
 
-I specialise in Flutter development, mobile application architecture, API integration, automated testing, CI/CD and delivering high-quality software across iOS, Android and Web.
+I'm a Senior Software Engineer with 8+ years building secure, scalable and reliable mobile, web and enterprise applications — including production banking apps at **Cynergy Bank, UK**.
 
-I'm also exploring Applied AI Engineering, integrating Generative AI, LLMs and intelligent automation into modern mobile applications.
+I specialise in Flutter development, mobile architecture, API integration, automated testing and CI/CD, delivering high-quality software across iOS, Android and Web. I'm also expanding into **Applied AI Engineering** — integrating Generative AI, LLMs and intelligent automation into modern mobile applications.
 
-- 💼 Professional experience: **Cynergy Bank (UK), Zealous Tech & Magnatec Systems**
-- 🏦 Domain experience: **Banking, FinTech, ERP & Business Applications**
+- 💼 Experience: **Cynergy Bank (UK), Zealous Tech & Magnatec Systems**
+- 🏦 Domains: **Banking, FinTech, ERP & Business Applications**
 - 📱 Specialisation: **Flutter, Dart & Cross-Platform Mobile Engineering**
 - 🏗️ Engineering focus: **Scalable Architecture, Security, Testing & CI/CD**
 - 🧠 Currently exploring: **Applied AI, LLM Integration & Agentic Workflows**
-- 🤝 Open to suitable **Remote Flutter & Mobile Engineering Opportunities**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/majid-ali-812275144/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majid-ali-dev.netlify.app/)
@@ -43,7 +41,9 @@ Key engineering contributions:
 
 ---
 
-## 📱 Mobile Development
+## 🛠️ Tech Stack
+
+**📱 Mobile Development**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
@@ -55,7 +55,7 @@ Key engineering contributions:
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" />
 </p>
 
-## 🏗️ Architecture & State Management
+**🏗️ Architecture & State Management**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Clean_Architecture-1565C0?style=for-the-badge" />
@@ -70,7 +70,7 @@ Key engineering contributions:
   <img src="https://img.shields.io/badge/Server_Driven_UI-00695C?style=for-the-badge" />
 </p>
 
-## 🌐 Networking, Backend & Data
+**🌐 Networking, Backend & Data**
 
 <p align="left">
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
@@ -83,7 +83,7 @@ Key engineering contributions:
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 </p>
 
-## 🧪 Testing & Engineering Quality
+**🧪 Testing & Engineering Quality**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Unit_Testing-2E7D32?style=for-the-badge" />
@@ -95,7 +95,7 @@ Key engineering contributions:
   <img src="https://img.shields.io/badge/Code_Review-37474F?style=for-the-badge" />
 </p>
 
-## ⚙️ CI/CD & Developer Tools
+**⚙️ CI/CD & Developer Tools**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -107,9 +107,7 @@ Key engineering contributions:
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
 
-## 🧠 Applied AI & Automation
-
-Expanding my mobile engineering expertise into AI-powered applications, intelligent assistants and automated workflows.
+**🧠 Applied AI & Automation**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Generative_AI-000000?style=for-the-badge&logo=openai&logoColor=white" />
@@ -126,52 +124,51 @@ Expanding my mobile engineering expertise into AI-powered applications, intellig
 
 ### FinTalk | AI Financial Assistant Prototype
 
-A Flutter-based personal finance application prototype combining financial dashboards, transaction management and conversational interfaces.
+A Flutter personal-finance app prototype combining financial dashboards, transaction management and conversational interfaces.
 
 **Engineering highlights:**
 
 - Feature-first application architecture
-- Riverpod state management and code generation
+- Riverpod state management with code generation
 - Repository and service patterns
 - GoRouter navigation
 - Reusable design system
 - Financial data visualisation
 - Simulated financial data and AI conversations
 
-**Technology:** Flutter, Dart, Riverpod, Freezed & GoRouter
+**Stack:** Flutter · Dart · Riverpod · Freezed · GoRouter
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MajidAli2006/AI-Financial-Advisor)
 
 ---
 
+## 📊 GitHub Activity
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MajidAli2006&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="Majid's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MajidAli2006&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MajidAli2006&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</p>
+
+---
+
 ## 🎯 Current Engineering Focus
 
-- Production-grade Flutter application architecture
-- Modular and scalable mobile applications
+- Production-grade, modular and scalable Flutter architecture
 - Mobile performance, security and accessibility
 - Automated testing and continuous delivery
-- AI-powered mobile experiences
-- Applied AI engineering and LLM integration
+- AI-powered mobile experiences and LLM integration
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm currently exploring suitable remote opportunities as a:
+I'm exploring remote **Senior / Lead Flutter** and **Cross-Platform Mobile Engineering** roles, and I'm keen to work with technology startups, FinTech companies, software agencies and enterprise engineering teams.
 
-- Senior Flutter Developer
-- Senior Mobile Software Engineer
-- Lead Flutter Developer
-- Cross-Platform Mobile Engineer
-- Mobile Application Developer
-
-I'm interested in working with technology startups, FinTech companies, software development agencies and enterprise engineering teams.
-
-📍 Based in Hertfordshire, United Kingdom.
-
-🌐 **Portfolio:** [majid-ali-dev.netlify.app](https://majid-ali-dev.netlify.app/)
-
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/majid-ali-812275144/)
+🌐 **Portfolio:** [majid-ali-dev.netlify.app](https://majid-ali-dev.netlify.app/) &nbsp;·&nbsp; 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/majid-ali-812275144/)
 
 ---
 
